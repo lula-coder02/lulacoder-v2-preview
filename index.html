@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#e7ead6" />
+    <meta name="theme-color" content="#ece5cf" />
     <title>Lula Coder — Web Developer | Websites &amp; Telegram Bots</title>
     <meta name="description" content="Lula Coder is a web developer who builds modern websites for businesses &amp; creators, and Telegram bots for automation. Python • JavaScript • HTML • CSS." />
     <meta name="keywords" content="Lula Coder, web developer, website developer, Telegram bot developer, Python, JavaScript, HTML, CSS, business websites, portfolio websites, online stores, restaurant websites, automation bots" />
@@ -75,13 +75,13 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 
     <style>
       :root {
-        --bg: #e7ead6;
-        --bg-raise: #d9dec2;
-        --bg-card: #eff1e0;
+        --bg: #ece5cf;
+        --bg-raise: #ded3b3;
+        --bg-card: #f5f0de;
         --ink: #1d3325;
         --ink-dim: #4b5a48;
         --ink-faint: #7f8b74;
@@ -91,9 +91,9 @@
         --accent-ink: #f4f2df;
         --radius: 14px;
         --pad: clamp(20px, 5vw, 72px);
-        --font: "Libre Franklin", system-ui, sans-serif;
-        --serif: "Newsreader", Georgia, serif;
-        --display: "Anton", "Libre Franklin", sans-serif;
+        --font: "Archivo", system-ui, sans-serif;
+        --serif: "Instrument Serif", Georgia, serif;
+        --display: "Archivo Black", "Archivo", sans-serif;
         --hand: "Caveat", cursive;
         --mono: "IBM Plex Mono", ui-monospace, monospace;
       }
@@ -347,7 +347,7 @@
         z-index: 50;
         display: flex; align-items: center; justify-content: space-between;
         padding: 14px var(--pad);
-        background: rgba(231, 234, 214, 0.88);
+        background: rgba(236, 229, 207, 0.88);
         backdrop-filter: blur(8px);
         border-bottom: 1px solid var(--line);
       }
@@ -432,7 +432,7 @@
         text-transform: uppercase;
         line-height: 0.84;
         letter-spacing: 0.005em;
-        font-size: clamp(110px, 23vw, 330px);
+        font-size: clamp(100px, 20.5vw, 300px);
         text-shadow: 5px 5px 0 rgba(168, 124, 20, 0.30);
         will-change: transform;
       }
@@ -511,7 +511,7 @@
       @media (max-width: 760px) {
         .hero { padding-top: 92px; }
         .hero-stage { min-height: 400px; align-items: flex-start; padding-top: 14px; }
-        .mega { font-size: 29vw; }
+        .mega { font-size: 26vw; }
         .mega .mrow-outline { -webkit-text-stroke-width: 2px; }
         .portrait { width: 57vw; right: -3vw; bottom: 9%; }
         .photo-frame { padding-bottom: 38px; }
@@ -1117,6 +1117,38 @@
         .hero-inner, .site-nav, .portrait { opacity: 1; }
         .boot { display: none; }
       }
+      /* ---------- v3: layered paper washes, lit hero, dark work ---------- */
+      body {
+        background-image:
+          radial-gradient(1100px 620px at 88% -5%, rgba(168,124,20,0.09), rgba(168,124,20,0) 60%),
+          radial-gradient(900px 700px at -12% 34%, rgba(29,51,37,0.07), rgba(29,51,37,0) 55%);
+        background-attachment: fixed;
+      }
+      #top {
+        background:
+          radial-gradient(1000px 560px at 78% 8%, rgba(168,124,20,0.13), rgba(168,124,20,0) 55%),
+          radial-gradient(760px 520px at 8% 92%, rgba(29,51,37,0.10), rgba(29,51,37,0) 60%);
+      }
+      #work {
+        background:
+          radial-gradient(900px 480px at 82% 0%, rgba(168,124,20,0.16), rgba(168,124,20,0) 55%),
+          linear-gradient(180deg, #14231a 0%, #1d3325 100%);
+        color: #ece5cf;
+      }
+      #work .section-title { color: #ece5cf; }
+      #work .section-num { color: rgba(236,229,207,0.55); }
+      #work .section-head p, #work .rule-note { color: rgba(236,229,207,0.66); }
+      #work .ghost { color: rgba(236,229,207,0.05); }
+      #work .project {
+        background: #22382a;
+        border-color: rgba(236,229,207,0.16);
+        color: #ece5cf;
+      }
+      #work .project h3, #work .project h4 { color: #ece5cf; }
+      #work .project p { color: rgba(236,229,207,0.78); }
+      #work .project-meta { border-top-color: rgba(236,229,207,0.16); }
+      #work .project-tags span { color: rgba(236,229,207,0.62); }
+      #work .project a { color: #ece5cf; }
     </style>
   </head>
   <body>
@@ -1257,7 +1289,7 @@
         <div class="reveal" data-delay="1">
           <figure class="about-photo">
             <div class="tilt">
-              <img loading="lazy" decoding="async" src="assets/img-e888c78fa716.webp" alt="On a city street — leather jacket over a plaid shirt, old stone buildings behind" />
+              <img loading="lazy" decoding="async" src="assets/img-e888c78fa716.webp" alt="A young man in a cream sweatshirt standing in a narrow cobblestone alley between old stone buildings" />
               <figcaption>out &amp; about, mostly</figcaption>
             </div>
           </figure>
@@ -1332,7 +1364,7 @@
         <div class="hscroll-viewport">
           <div class="hscroll-track" id="hscrollTrack">
             <article class="hcard">
-              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-826aded16147.webp" alt="Hands holding a phone with a chat conversation open" /></div>
+              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-826aded16147.webp" alt="Close-up of hands typing on a smartphone" /></div>
               <div class="hcard-body">
                 <div class="hcard-top"><span>AI Bot · Flagship</span><span class="idx">01 / 05</span></div>
                 <h3>Robin</h3>
@@ -1342,7 +1374,7 @@
             </article>
 
             <article class="hcard">
-              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-fffa8c9625cb.webp" alt="A video editing timeline spread across a monitor in a dark room" /></div>
+              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-fffa8c9625cb.webp" alt="A professional cinema camera on a film set, in black and white" /></div>
               <div class="hcard-body">
                 <div class="hcard-top"><span>Telegram Bot</span><span class="idx">02 / 05</span></div>
                 <h3>Auto Caption Bot</h3>
@@ -1351,7 +1383,7 @@
             </article>
 
             <article class="hcard">
-              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-94553d6b9df3.webp" alt="Over-the-shoulder view of a phone showing a dark chat screen" /></div>
+              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-94553d6b9df3.webp" alt="A young man on a wet city sidewalk at night, looking at his phone" /></div>
               <div class="hcard-body">
                 <div class="hcard-top"><span>WhatsApp Bot</span><span class="idx">03 / 05</span></div>
                 <h3>WhatsApp Bot</h3>
@@ -1360,7 +1392,7 @@
             </article>
 
             <article class="hcard">
-              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-135899bbebed.webp" alt="A city skyline at dusk — lit towers over a river" /></div>
+              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-135899bbebed.webp" alt="Tokyo Tower lit up above the Tokyo skyline at twilight" /></div>
               <div class="hcard-body">
                 <div class="hcard-top"><span>Website</span><span class="idx">04 / 05</span></div>
                 <h3>FlowBitWeb</h3>
@@ -1369,7 +1401,7 @@
             </article>
 
             <article class="hcard">
-              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-a8be0e7e46c9.webp" alt="Shelves packed with anime figures" /></div>
+              <div class="hcard-photo"><img loading="lazy" decoding="async" src="assets/img-a8be0e7e46c9.webp" alt="A lit glass cabinet packed with anime figurines" /></div>
               <div class="hcard-body">
                 <div class="hcard-top"><span>Network</span><span class="idx">05 / 05</span></div>
                 <h3>ANIME SHIT</h3>
@@ -1395,7 +1427,7 @@
 
       <div class="projects-grid">
         <article class="project wide reveal" data-tilt>
-          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-826aded16147.webp" alt="Hands holding a phone with a chat conversation open" /></div>
+          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-826aded16147.webp" alt="Close-up of hands typing on a smartphone" /></div>
           <div class="project-top">
             <span class="project-idx">P—01</span>
             <span class="project-kind">AI Bot · Flagship</span>
@@ -1409,7 +1441,7 @@
         </article>
 
         <article class="project reveal" data-tilt>
-          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-fffa8c9625cb.webp" alt="A video editing timeline spread across a monitor in a dark room" /></div>
+          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-fffa8c9625cb.webp" alt="A professional cinema camera on a film set, in black and white" /></div>
           <div class="project-top">
             <span class="project-idx">P—02</span>
             <span class="project-kind">Telegram Bot</span>
@@ -1422,7 +1454,7 @@
         </article>
 
         <article class="project reveal" data-delay="1" data-tilt>
-          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-94553d6b9df3.webp" alt="Over-the-shoulder view of a phone showing a dark chat screen" /></div>
+          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-94553d6b9df3.webp" alt="A young man on a wet city sidewalk at night, looking at his phone" /></div>
           <div class="project-top">
             <span class="project-idx">P—03</span>
             <span class="project-kind">WhatsApp Bot</span>
@@ -1435,7 +1467,7 @@
         </article>
 
         <article class="project reveal" data-tilt>
-          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-135899bbebed.webp" alt="A city skyline at dusk — lit towers over a river" /></div>
+          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-135899bbebed.webp" alt="Tokyo Tower lit up above the Tokyo skyline at twilight" /></div>
           <div class="project-top">
             <span class="project-idx">P—04</span>
             <span class="project-kind">Website</span>
@@ -1448,7 +1480,7 @@
         </article>
 
         <article class="project reveal" data-delay="1" data-tilt>
-          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-a8be0e7e46c9.webp" alt="Shelves packed with anime figures" /></div>
+          <div class="project-photo"><img loading="lazy" decoding="async" data-plx-img src="assets/img-a8be0e7e46c9.webp" alt="A lit glass cabinet packed with anime figurines" /></div>
           <div class="project-top">
             <span class="project-idx">P—05</span>
             <span class="project-kind">Network</span>
